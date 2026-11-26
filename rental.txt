@@ -1,2 +1,7 @@
 Car Rental System
-Welcome to our car rental service.
+
+Rental Payment Details:
+1. UPI Payment
+2. Credit Card
+3. Debit Card
+4. Cash Payment
