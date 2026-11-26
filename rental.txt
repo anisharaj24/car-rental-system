@@ -1,2 +1,8 @@
 Car Rental System
 Welcome to our car rental service.
+Car Rental System
+
+Available Cars:
+1. Toyota Fortuner - Rs. 3500/day
+2. Honda City - Rs. 2000/day
+3. Hyundai Creta - Rs. 2500/day
